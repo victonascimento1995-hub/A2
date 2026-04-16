@@ -117,7 +117,7 @@ Instituto Federal de Educação, Ciências e Tecnologia do Piauí - IFPI, Brasil
       </main>
 
       <footer>
-        <p>&copy; 2026 - Desenvolvido por Pedro Alex</p>
+        <p>&copy; 2026 - Desenvolvido por Ariel Carvalho</p>
       </footer>
     </div>
   );
